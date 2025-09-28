@@ -1,0 +1,96 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9fb;
+  color: #333;
+}
+
+/* Navigation */
+nav {
+  background: #007bff;
+  padding: 15px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+
+/* Card Style Sections */
+.card {
+  max-width: 800px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  text-align: center;
+  border: 2px solid #e6e6e6;
+}
+.card:hover {
+  border-color: #007bff;
+  transform: scale(1.01);
+  transition: 0.3s;
+}
+
+/* Home */
+#home img {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid #007bff;
+}
+.highlight {
+  color: #007bff;
+}
+
+/* Projects */
+.project-card {
+  background: #f4f8ff;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 6px solid #007bff;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+.project-card:hover {
+  background: #eaf2ff;
+  transition: 0.3s;
+}
+
+/* Contact */
+.contact-list p {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+.contact-list a {
+  color: #007bff;
+  font-weight: bold;
+  text-decoration: none;
+}
+.contact-list a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #007bff;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
